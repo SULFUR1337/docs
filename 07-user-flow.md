@@ -44,4 +44,4 @@
 - Событие сыгранного раунда отображается в истории операций пользователя и в общей Live-ленте.
 
 ## Схема (ссылка)
-`[https://www.figma.com/file/sulfur-user-flow-v1](https://www.figma.com/board/BiJxTHuAyVhQTO7doaVkxI/SULFUR1337?node-id=0-1&t=PTo2Zdifx8I2MavS-1)` 
+[Схема](https://www.figma.com/board/BiJxTHuAyVhQTO7doaVkxI/SULFUR1337?node-id=0-1&t=PTo2Zdifx8I2MavS-1) 
